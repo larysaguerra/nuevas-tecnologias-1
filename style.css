@@ -94,3 +94,24 @@ h1.marquesina {
     background: rgba(255, 255, 255, 0.08);
     transition: background 0.3s ease;
 }
+
+/* Botón Editar */
+.btn-editar {
+    background-color: #ff6b9d;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-editar:hover {
+    background-color: #ff5287;
+    transform: scale(1.05);
+}
+
+.btn-editar:active {
+    transform: scale(0.98);
+}
