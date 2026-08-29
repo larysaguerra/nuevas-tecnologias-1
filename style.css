@@ -19,10 +19,43 @@ h1, h2 {
     }
 }
 
-.marquesina {
+h1.marquesina {
     animation: marquesina 8s linear infinite;
     white-space: nowrap;
     overflow: hidden;
-    display: inline-block;
+    display: block;
     width: 100%;
+}
+
+/* Tarjeta de Perfil */
+.perfil-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(4px);
+}
+
+.perfil-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.perfil-card h3 {
+    color: #ffffff;
+    margin: 15px 0;
+    font-size: 1.5em;
+}
+
+.perfil-card p {
+    color: #e0e0e0;
+    margin: 10px 0;
+    font-size: 1em;
 }

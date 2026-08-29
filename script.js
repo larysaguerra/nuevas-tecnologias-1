@@ -1,7 +1,7 @@
-// Animar el subtítulo como marquesina
+// Animar el título como marquesina
 document.addEventListener('DOMContentLoaded', function() {
-    const subtitle = document.querySelector('h2');
-    if (subtitle) {
-        subtitle.classList.add('marquesina');
+    const title = document.querySelector('h1');
+    if (title) {
+        title.classList.add('marquesina');
     }
 });
