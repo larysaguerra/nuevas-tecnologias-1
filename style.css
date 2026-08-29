@@ -1,0 +1,28 @@
+body {
+    background-color: #663399;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #ffffff;
+    text-align: center;
+}
+
+@keyframes marquesina {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.marquesina {
+    animation: marquesina 8s linear infinite;
+    white-space: nowrap;
+    overflow: hidden;
+    display: inline-block;
+    width: 100%;
+}
