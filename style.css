@@ -20,7 +20,7 @@ h1, h2 {
 }
 
 h1.marquesina {
-    animation: marquesina 8s linear infinite;
+    animation: marquesina 10s linear infinite;
     white-space: nowrap;
     overflow: hidden;
     display: block;
@@ -113,5 +113,26 @@ h1.marquesina {
 }
 
 .btn-editar:active {
+    transform: scale(0.98);
+}
+
+/* Botón Eliminar */
+.btn-eliminar {
+    background-color: #e74c3c;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
+
+.btn-eliminar:active {
     transform: scale(0.98);
 }

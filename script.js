@@ -12,4 +12,14 @@ document.addEventListener('DOMContentLoaded', function() {
             alert('Elemento editado');
         });
     });
+    
+    // Agregar funcionalidad a botones de eliminar
+    const botonesEliminar = document.querySelectorAll('.btn-eliminar');
+    botonesEliminar.forEach(function(boton) {
+        boton.addEventListener('click', function() {
+            if (confirm('¿Seguro desea eliminar?')) {
+                alert('Elemento eliminado');
+            }
+        });
+    });
 });
