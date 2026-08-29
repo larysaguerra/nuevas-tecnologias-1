@@ -19,10 +19,120 @@ h1, h2 {
     }
 }
 
-.marquesina {
-    animation: marquesina 8s linear infinite;
+h1.marquesina {
+    animation: marquesina 10s linear infinite;
     white-space: nowrap;
     overflow: hidden;
-    display: inline-block;
+    display: block;
     width: 100%;
+}
+
+/* Tarjeta de Perfil */
+.perfil-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(4px);
+}
+
+.perfil-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.perfil-card h3 {
+    color: #ffffff;
+    margin: 15px 0;
+    font-size: 1.5em;
+}
+
+.perfil-card p {
+    color: #e0e0e0;
+    margin: 10px 0;
+    font-size: 1em;
+}
+
+/* Tabla de Tecnologías */
+.tecnologias-table {
+    max-width: 900px;
+    margin: 40px auto;
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.tecnologias-table thead {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.tecnologias-table th {
+    padding: 15px;
+    text-align: left;
+    color: #ffffff;
+    font-weight: bold;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.tecnologias-table td {
+    padding: 12px 15px;
+    color: #e0e0e0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tecnologias-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transition: background 0.3s ease;
+}
+
+/* Botón Editar */
+.btn-editar {
+    background-color: #ff6b9d;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-editar:hover {
+    background-color: #ff5287;
+    transform: scale(1.05);
+}
+
+.btn-editar:active {
+    transform: scale(0.98);
+}
+
+/* Botón Eliminar */
+.btn-eliminar {
+    background-color: #e74c3c;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
+
+.btn-eliminar:active {
+    transform: scale(0.98);
 }
